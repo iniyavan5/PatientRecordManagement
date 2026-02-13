@@ -1,0 +1,16 @@
+Patient_Table:
+
+create table PATIENT_TBL(
+PATIENTID varchar2(12) 	primary key,
+PATIENTNAME varchar2(50) not null,
+DISEASE varchar2(50) not null,
+ADMISSION_DATE date not null,
+AGE number(2),
+REMARKS varchar2(100)
+);
+
+CREATE SEQUENCE PATIENT_SEQ
+START WITH 10
+MINVALUE 10
+MAXVALUE 99
+INCREMENT BY 1;
